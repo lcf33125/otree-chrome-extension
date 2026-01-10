@@ -1,13 +1,25 @@
 {
-  "name": "chrome-extension-boilerplate-react-vite",
-  "version": "0.5.0",
-  "description": "chrome extension boilerplate",
+  "name": "otree-launcher-helper",
+  "version": "1.0.0",
+  "description": "Chrome extension that enhances oTree Hub workflow with one-click project launching and code browsing features",
   "license": "MIT",
   "private": true,
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite.git"
+    "url": "https://github.com/lcf33125/otree-chrome-extension.git"
+  },
+  "keywords": [
+    "otree",
+    "chrome-extension",
+    "research",
+    "behavioral-economics",
+    "otree-hub",
+    "otree-launcher"
+  ],
+  "author": {
+    "name": "lcf33125",
+    "url": "https://github.com/lcf33125"
   },
   "type": "module",
   "scripts": {

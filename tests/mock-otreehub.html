@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mock oTree Hub - Public Projects (For Testing)</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.2/css/bootstrap.min.css" integrity="sha384-Smlep5jCw/wG7hdkwQ/Z5nLIefveQRIY9nfy6xoR1uRYBtpZgI6339F5dgvm/e9B" crossorigin="anonymous">
+    <style>
+        .github-avatar {
+            height: 1em;
+            border-radius: 50%;
+            position: relative;
+            top: -3px;
+        }
+        /* Styles for injected buttons */
+        .otree-helper-btn {
+            display: inline-block;
+            padding: 4px 8px;
+            margin-left: 8px;
+            border: 1px solid #dc3545;
+            border-radius: 4px;
+            color: #dc3545;
+            text-decoration: none;
+            font-size: 12px;
+            transition: all 0.2s;
+        }
+        .otree-helper-btn:hover {
+            background-color: #dc3545;
+            color: white;
+            text-decoration: none;
+        }
+        .btn-preview { border-color: #007bff; color: #007bff; }
+        .btn-preview:hover { background-color: #007bff; color: white; }
+        .btn-code { border-color: #28a745; color: #28a745; }
+        .btn-code:hover { background-color: #28a745; color: white; }
+        .btn-launcher { border-color: #dc3545; color: #dc3545; }
+        .btn-launcher:hover { background-color: #dc3545; color: white; }
+    </style>
+</head>
+
+<body>
+<div class="container">
+<nav class="navbar navbar-dark bg-dark navbar-expand-sm">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="/">oTree Hub</a>
+    </div>
+    <ul class="navbar-nav mr-auto">
+        <li class="nav-item">
+            <a class="nav-link" href="/studio/">Studio</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/otai/projects/">OTAI <span class="badge badge-secondary">New</span></a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/my_projects/">Heroku</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/forum/">Forum</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/projects/">Public&nbsp;projects</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/projects/?featured=1">Featured</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/code/">Example&nbsp;code</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/account/">Account</a>
+        </li>
+    </ul>
+  </div>
+</nav>
+    <br>
+
+    <h2>Public Projects (Mock for Testing)</h2>
+
+    <ul class="nav nav-tabs">
+        <li class="nav-item">
+            <a class="nav-link active" href="#">Recent</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="?featured=1">Featured</a>
+        </li>
+    </ul>
+
+    <br>
+
+    <!-- Project 1: aqueous-cliffs-60932 -->
+    <div class="project-section">
+        <h3>
+            aqueous-cliffs-60932
+            <a href="/projects/aqueous-cliffs-60932/" title="Shareable link">
+                <img src="/static/fa-icons/link.svg" style="height: 0.5em">
+            </a>
+        </h3>
+
+        <h5>Links</h5>
+        <ul>
+            <li><a href="https://aqueous-cliffs-60932.herokuapp.com/" target="_blank">Demo</a></li>
+            <li><a href="https://github.com/oTree-org/otree-docs/tree/master/source">Browse source code</a></li>
+            <li><a href="https://s3.amazonaws.com/otreehub/public_blobs/aqueous-cliffs-60932.otreezip">Download</a></li>
+        </ul>
+
+        <h5>Author</h5>
+        <p>Ilkka Leppanen (i.leppanen@lboro.ac.uk)</p>
+
+        <h5>Apps</h5>
+        <ul>
+            <li><b id="otree-app-name">columbiacardtask</b></li>
+            <li><b id="otree-app-name">columbiacardtask_live</b></li>
+            <li><b id="otree-app-name">desktop_columbiacardtask_live</b></li>
+        </ul>
+
+        <h5>Last updated</h5>
+        <p>2026-01-09</p>
+
+        <hr>
+    </div>
+
+    <!-- Project 2: sst-main-04072023 -->
+    <div class="project-section">
+        <h3>
+            sst-main-04072023
+            <a href="/projects/sst-main-04072023/" title="Shareable link">
+                <img src="/static/fa-icons/link.svg" style="height: 0.5em">
+            </a>
+        </h3>
+
+        <h5>Links</h5>
+        <ul>
+            <li><a href="https://sst-main-04072023.herokuapp.com/" target="_blank">Demo</a></li>
+            <li><a href="https://github.com/yangcc8380866/sst-experiment">Browse source code</a></li>
+            <li><a href="https://s3.amazonaws.com/otreehub/public_blobs/sst-main-04072023.otreezip">Download</a></li>
+        </ul>
+
+        <h5>Author</h5>
+        <p>yangcc8380866</p>
+
+        <h5>Apps</h5>
+        <ul>
+            <li><b id="otree-app-name">Checkout</b></li>
+        </ul>
+
+        <h5>Last updated</h5>
+        <p>2026-01-09</p>
+
+        <hr>
+    </div>
+
+    <!-- Project 3: test-project-dynamic -->
+    <div class="project-section">
+        <h3>
+            test-project-dynamic
+            <a href="/projects/test-project-dynamic/" title="Shareable link">
+                <img src="/static/fa-icons/link.svg" style="height: 0.5em">
+            </a>
+        </h3>
+
+        <h5>Links</h5>
+        <ul>
+            <li><a href="https://test-project-dynamic.herokuapp.com/" target="_blank">Demo</a></li>
+            <li><a href="https://github.com/test-user/test-project">Browse source code</a></li>
+            <li><a href="https://s3.amazonaws.com/otreehub/public_blobs/test-project-dynamic.otreezip">Download</a></li>
+        </ul>
+
+        <h5>Author</h5>
+        <p>Test User (test@example.com)</p>
+
+        <h5>Apps</h5>
+        <ul>
+            <li><b id="otree-app-name">public_goods</b></li>
+            <li><b id="otree-app-name">survey</b></li>
+        </ul>
+
+        <h5>Last updated</h5>
+        <p>2026-01-10</p>
+
+        <hr>
+    </div>
+
+    <!-- Testing Section: Dynamic Content Addition -->
+    <div style="margin-top: 40px; padding: 20px; background-color: #f8f9fa; border: 1px solid #dee2e6;">
+        <h4>Testing Controls</h4>
+        <p>Use these buttons to test the extension's dynamic content detection:</p>
+
+        <button id="add-project-btn" class="btn btn-primary">Add New Project</button>
+        <button id="remove-project-btn" class="btn btn-danger">Remove Last Project</button>
+        <button id="check-buttons-btn" class="btn btn-info">Check Button Count</button>
+
+        <div id="test-output" style="margin-top: 10px; padding: 10px; background-color: white;"></div>
+    </div>
+</div>
+
+<script>
+    // Testing utilities
+    let projectCounter = 4;
+
+    document.getElementById('add-project-btn').addEventListener('click', function() {
+        const container = document.querySelector('.container');
+        const newProject = document.createElement('div');
+        newProject.className = 'project-section';
+        newProject.innerHTML = `
+            <h3>
+                dynamic-project-${projectCounter}
+                <a href="/projects/dynamic-project-${projectCounter}/" title="Shareable link">
+                    <img src="/static/fa-icons/link.svg" style="height: 0.5em">
+                </a>
+            </h3>
+
+            <h5>Links</h5>
+            <ul>
+                <li><a href="https://dynamic-project-${projectCounter}.herokuapp.com/" target="_blank">Demo</a></li>
+                <li><a href="https://github.com/test/dynamic-${projectCounter}">Browse source code</a></li>
+                <li><a href="https://s3.amazonaws.com/otreehub/public_blobs/dynamic-${projectCounter}.otreezip">Download</a></li>
+            </ul>
+
+            <h5>Apps</h5>
+            <ul>
+                <li><b id="otree-app-name">test_app_${projectCounter}</b></li>
+            </ul>
+
+            <h5>Last updated</h5>
+            <p>${new Date().toISOString().split('T')[0]}</p>
+
+            <hr>
+        `;
+
+        // Insert before testing controls
+        const testingSection = document.querySelector('.container > div:last-child');
+        container.insertBefore(newProject, testingSection);
+
+        updateOutput(`Added dynamic-project-${projectCounter}. Extension should detect and inject buttons.`);
+        projectCounter++;
+    });
+
+    document.getElementById('remove-project-btn').addEventListener('click', function() {
+        const projects = document.querySelectorAll('.project-section');
+        if (projects.length > 3) {
+            projects[projects.length - 1].remove();
+            updateOutput(`Removed last project. ${projects.length - 1} projects remaining.`);
+        } else {
+            updateOutput('Cannot remove - keeping at least 3 projects for testing.');
+        }
+    });
+
+    document.getElementById('check-buttons-btn').addEventListener('click', function() {
+        const buttons = document.querySelectorAll('.otree-helper-btn');
+        const previewBtns = document.querySelectorAll('.btn-preview').length;
+        const codeBtns = document.querySelectorAll('.btn-code').length;
+        const launcherBtns = document.querySelectorAll('.btn-launcher').length;
+
+        updateOutput(`
+            Total extension buttons: ${buttons.length}<br>
+            Preview buttons: ${previewBtns}<br>
+            Browser Code buttons: ${codeBtns}<br>
+            Launcher buttons: ${launcherBtns}<br>
+            <br>
+            Expected: 3 of each per project (9 total per project)
+        `);
+    });
+
+    function updateOutput(message) {
+        const output = document.getElementById('test-output');
+        output.innerHTML = `<strong>[${new Date().toLocaleTimeString()}]</strong> ${message}`;
+    }
+
+    // Initial message
+    window.addEventListener('load', function() {
+        updateOutput('Page loaded. Extension should inject buttons next to Demo, Browse source code, and Download links.');
+    });
+
+    // Log console messages for debugging
+    console.log('[Mock oTree Hub] Test page loaded');
+    console.log('[Mock oTree Hub] This page simulates the oTree Hub projects listing');
+    console.log('[Mock oTree Hub] Load your extension to see it inject buttons');
+</script>
+
+</body>
+</html>

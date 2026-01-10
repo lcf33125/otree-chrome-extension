@@ -1,0 +1,204 @@
+/**
+ * Styles for oTree Launcher Helper buttons
+ * Injected into oTree Hub pages
+ */
+
+.otree-helper-btn {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 3px 8px;
+  border: 1px solid #dc3545;
+  color: #dc3545;
+  text-decoration: none;
+  font-size: 0.875em;
+  font-weight: 500;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+
+.otree-helper-btn:hover {
+  background-color: #dc3545;
+  color: #ffffff;
+  text-decoration: none;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(220, 53, 69, 0.2);
+}
+
+.otree-helper-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(220, 53, 69, 0.2);
+}
+
+/* Individual button variants */
+
+.otree-helper-btn.btn-preview {
+  border-color: #007bff;
+  color: #007bff;
+}
+
+.otree-helper-btn.btn-preview:hover {
+  background-color: #007bff;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 123, 255, 0.2);
+}
+
+.otree-helper-btn.btn-code {
+  border-color: #28a745;
+  color: #28a745;
+}
+
+.otree-helper-btn.btn-code:hover {
+  background-color: #28a745;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(40, 167, 69, 0.2);
+}
+
+.otree-helper-btn.btn-launcher {
+  border-color: #dc3545;
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.otree-helper-btn.btn-launcher:hover {
+  background-color: #dc3545;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(220, 53, 69, 0.3);
+}
+
+/* Installation banner styles */
+
+.otree-helper-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 10000;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.otree-helper-banner-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.otree-helper-banner-icon {
+  font-size: 24px;
+}
+
+.otree-helper-banner-text {
+  flex: 1;
+}
+
+.otree-helper-banner-text strong {
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.otree-helper-banner-link {
+  display: inline-block;
+  padding: 6px 16px;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.otree-helper-banner-link:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.otree-helper-banner-close {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0 8px;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+  line-height: 1;
+}
+
+.otree-helper-banner-close:hover {
+  opacity: 1;
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 768px) {
+  .otree-helper-btn {
+    margin-left: 5px;
+    padding: 2px 6px;
+    font-size: 0.75em;
+  }
+
+  .otree-helper-banner {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 15px;
+  }
+
+  .otree-helper-banner-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
+/* Loading state for launcher button */
+
+.otree-helper-btn.btn-launcher.loading {
+  position: relative;
+  color: transparent;
+  pointer-events: none;
+}
+
+.otree-helper-btn.btn-launcher.loading::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  top: 50%;
+  left: 50%;
+  margin-left: -7px;
+  margin-top: -7px;
+  border: 2px solid #dc3545;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spinner 0.6s linear infinite;
+}
+
+@keyframes spinner {
+  to {
+    transform: rotate(360deg);
+  }
+}

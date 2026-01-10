@@ -1,0 +1,14 @@
+{
+  "extends": "@extension/tsconfig/module",
+  "compilerOptions": {
+    "lib": ["dom", "es2015"],
+    "types": ["node", "jest"],
+    "resolveJsonModule": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "include": ["./**/*.ts", "./**/*.test.ts"]
+}
